@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create a Portrait</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <a class="title" href="/">Quiet Dog Gallery</a>
+      <a class="button" href="/">Gallery</a>
+    </header>
+
+    <section class="section">
+      <h1 class="title">Upload a dog photo</h1>
+      <p class="subtitle">We transform each image into a calm, paper-textured portrait.</p>
+      <form id="upload-form" class="form">
+        <input id="image-input" name="image" type="file" accept="image/png, image/jpeg" required />
+        <select id="style-select" name="style">
+          <option value="crayon">Crayon</option>
+          <option value="watercolor">Watercolor</option>
+        </select>
+        <button class="button" type="submit">Upload &amp; Transform</button>
+      </form>
+      <div id="upload-status" class="notice" hidden></div>
+    </section>
+  </main>
+  <script src="/scripts/upload.js"></script>
+</body>
+</html>
